@@ -12,15 +12,16 @@ The Soldier Monitoring System Using LoRa is designed to monitor soldiers' health
 - Display received information at the base station.
 
 ## 3. Hardware Components
-- ESP32 Development Board
-- LoRa Module (SX1278/Ra-02)
-- GPS Module (NEO-6M)
-- Heart Rate Sensor
-- Push Button for Emergency Alert
-- Jumper Wires
-- Breadboard
-- USB Cable
-- Power Supply
+ESP32 Development Board
+LoRa Module (SX1278 / RA-02)
+GPS Module (NEO-6M)
+MAX30100 Heart Rate and SpO2 Sensor
+Emergency SOS Push Button
+LoRa Receiver Module
+Jumper Wires
+Breadboard
+USB Cable
+Power Supply
 
 ## 4. Software Requirements
 - Arduino IDE
