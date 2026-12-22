@@ -5,11 +5,7 @@
 The Soldier Monitoring System Using LoRa is designed to monitor soldiers' health and location in remote and dangerous environments. The system uses ESP32 and LoRa communication to transmit information to a base station.
 
 ## 2. Objectives
-- Monitor soldier location using GPS.
-- Transmit data using LoRa communication.
-- Monitor heart rate using a heart rate sensor.
-- Provide an emergency alert using an SOS button.
-- Display received information at the base station.
+The Soldier Monitoring System Using LoRa is designed to monitor soldier location and transmit emergency information to a base station. The system uses ESP32, GPS, and LoRa communication. The GPS module provides location coordinates, while the SOS button is used to send an emergency alert. The LoRa module wirelessly transmits the information to the receiver unit.
 
 ## 3. Hardware Components
 - ESP32 Development Board
