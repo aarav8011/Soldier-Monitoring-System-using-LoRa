@@ -32,12 +32,7 @@ The Soldier Monitoring System Using LoRa is designed to monitor soldiers' health
 
 
 ## 5. Working Principle
-1. The GPS module collects the soldier's location.
-2. The heart rate sensor measures heart rate.
-3. The ESP32 processes the sensor information.
-4. The LoRa module transmits the information to the base station.
-5. The receiver ESP32 receives the transmitted data.
-6. An emergency message can be sent when the SOS button is pressed.
+The GPS module collects the soldier's location, while the MAX30100 sensor measures heart rate and SpO2. The ESP32 processes the sensor data and transmits it to the receiver using LoRa communication. The emergency SOS button is used to send an alert during emergency situations. The receiver collects the transmitted information and displays the soldier's health and location details.
 
 ## 6. Communication
 LoRa is used for long-range, low-power wireless communication between the soldier unit and the base station.
