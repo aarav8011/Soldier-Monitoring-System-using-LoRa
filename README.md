@@ -39,11 +39,11 @@ The Soldier Monitoring System Using LoRa is designed to monitor soldier location
 LoRa is used for long-range, low-power wireless communication between the soldier unit and the base station.
 
 ## 7. Applications
-- Soldier health monitoring
-- Military communication
-- Emergency location tracking
-- Remote personnel monitoring
-- Disaster response operations
+Soldier location monitoring.
+Emergency communication.
+Remote personnel monitoring.
+Disaster management.
+Wireless sensor monitoring.
 
 ## 8. Expected Outcome
 The prototype is expected to transmit soldier location and available sensor information to a base station using LoRa communication.
