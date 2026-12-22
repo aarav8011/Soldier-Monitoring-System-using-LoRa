@@ -21,13 +21,15 @@ The Soldier Monitoring System Using LoRa is designed to monitor soldiers' health
 - Jumper Wires
 - Breadboard
 - USB Cable
--Power Supply
+- Power Supply
 
 ## 4. Software Requirements
 - Arduino IDE
 - ESP32 Board Package
 - TinyGPSPlus Library
 - LoRa Library
+- MAX30100 Library
+
 
 ## 5. Working Principle
 1. The GPS module collects the soldier's location.
